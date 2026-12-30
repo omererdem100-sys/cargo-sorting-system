@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+target/
+out/
+*.class
+*.jar
+kargo-merkezi-data/
+*.db

@@ -1,0 +1,8 @@
+﻿barcode;city;weight;width;height;length;service
+GR11-001;İstanbul;5.5;20;15;30;STANDARD
+GR11-002;Ankara;12;35;25;40;EXPRESS
+GR11-003;İzmir;2;15;10;18;FRAGILE
+GR11-004;Bursa;34;45;35;50;STANDARD
+GR11-005;Antalya;8;25;20;33;EXPRESS
+GR11-006;İstanbul;7;22;22;30;FRAGILE
+GR11-007;Ankara;15;35;30;45;STANDARD
